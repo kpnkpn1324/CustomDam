@@ -1,0 +1,4 @@
+name: CustomDam
+version: '1.0-SNAPSHOT'
+main: project.customDam.CustomDam
+api-version: '1.20'
